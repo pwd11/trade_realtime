@@ -49,12 +49,5 @@ mvn clean compile -DskipTests
 
 ## 运行前准备
 
-运行任务前需确保相关外部服务可用，并与 `realtime-common` 中的常量配置保持一致：
-
-- Kafka broker：`hadoop102:9092,hadoop103:9092,hadoop104:9092`
-- MySQL：`hadoop102:3306`
-- HBase namespace：`gmall2024`
-- Doris FE：`hadoop102:7030`
-- Doris database：`gmall2024_realtime`
-
+运行任务前需确保相关外部服务可用，并与 `realtime-common` 中的常量配置保持一致
 具体任务入口类位于各子模块的 `src/main/java` 目录中，可根据要运行的分层和主题选择对应 App 类提交到 Flink 集群。
